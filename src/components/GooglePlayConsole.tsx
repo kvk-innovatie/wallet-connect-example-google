@@ -2,10 +2,17 @@ import { useState } from "react";
 import { Bell, Home, Shield, Users, Package, Download, UserCheck, Activity, Settings, Smartphone, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
 import { Card } from "./ui/card";
-import VerificationDialog from "./VerificationDialog";
+import TestDialog from "./TestDialog";
 
 const GooglePlayConsole = () => {
   const [verificationDialogOpen, setVerificationDialogOpen] = useState(false);
+  
+  const handleGetStartedClick = () => {
+    console.log("Get started button clicked");
+    console.log("Current dialog state:", verificationDialogOpen);
+    setVerificationDialogOpen(true);
+    console.log("Dialog should now be open");
+  };
   
   const sidebarItems = [
     { icon: Home, label: "Home", active: true },
@@ -100,7 +107,7 @@ const GooglePlayConsole = () => {
                   </p>
                   <Button 
                     className="bg-google-blue hover:bg-google-blue-hover text-white"
-                    onClick={() => setVerificationDialogOpen(true)}
+                    onClick={handleGetStartedClick}
                   >
                     Get started
                   </Button>
@@ -111,9 +118,12 @@ const GooglePlayConsole = () => {
         </main>
       </div>
       
-      <VerificationDialog 
+      <TestDialog 
         open={verificationDialogOpen}
-        onOpenChange={setVerificationDialogOpen}
+        onOpenChange={(open) => {
+          console.log("Dialog onOpenChange called with:", open);
+          setVerificationDialogOpen(open);
+        }}
       />
     </div>
   );

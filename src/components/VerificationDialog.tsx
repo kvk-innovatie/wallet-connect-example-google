@@ -39,6 +39,8 @@ interface VerificationDialogProps {
 }
 
 const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenChange }) => {
+  console.log("VerificationDialog rendered with open:", open);
+  
   const [step, setStep] = useState(1);
   const [agreedToPrivacy, setAgreedToPrivacy] = useState(false);
   const [personalData, setPersonalData] = useState<PersonalDetailsForm | null>(null);
