@@ -57,6 +57,13 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        google: {
+          blue: "hsl(var(--google-blue))",
+          "blue-hover": "hsl(var(--google-blue-hover))",
+          sidebar: "hsl(var(--google-sidebar))",
+          "sidebar-selected": "hsl(var(--google-sidebar-selected))",
+          "border-accent": "hsl(var(--google-border-accent))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
