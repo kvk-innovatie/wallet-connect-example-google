@@ -1,8 +1,12 @@
+import { useState } from "react";
 import { Bell, Home, Shield, Users, Package, Download, UserCheck, Activity, Settings, Smartphone, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
 import { Card } from "./ui/card";
+import VerificationDialog from "./VerificationDialog";
 
 const GooglePlayConsole = () => {
+  const [verificationDialogOpen, setVerificationDialogOpen] = useState(false);
+  
   const sidebarItems = [
     { icon: Home, label: "Home", active: true },
     { icon: Shield, label: "Policy status" },
@@ -94,7 +98,10 @@ const GooglePlayConsole = () => {
                   <p className="text-sm text-gray-600 mb-4">
                     Upload official documents to verify your identity and organization details. This process ensures secure payments and compliance with financial regulations. The verification process may take a few days.
                   </p>
-                  <Button className="bg-google-blue hover:bg-google-blue-hover text-white">
+                  <Button 
+                    className="bg-google-blue hover:bg-google-blue-hover text-white"
+                    onClick={() => setVerificationDialogOpen(true)}
+                  >
                     Get started
                   </Button>
                 </div>
@@ -103,6 +110,11 @@ const GooglePlayConsole = () => {
           </Card>
         </main>
       </div>
+      
+      <VerificationDialog 
+        open={verificationDialogOpen}
+        onOpenChange={setVerificationDialogOpen}
+      />
     </div>
   );
 };
