@@ -1,0 +1,27 @@
+/* Wallet Connect Button Styling using ::part() selectors */
+nl-wallet-button::part(button) {
+  background: #1a73e8 !important;
+  background-color: #1a73e8 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  padding: 12px 24px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease !important;
+  min-height: 44px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+nl-wallet-button::part(button):hover {
+  background: #1557b0 !important;
+  background-color: #1557b0 !important;
+}
+
+nl-wallet-button::part(button-span) {
+  color: white !important;
+  font-weight: 500 !important;
+  font-family: inherit !important;
+}

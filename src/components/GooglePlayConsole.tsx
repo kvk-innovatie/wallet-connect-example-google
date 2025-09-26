@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Bell, Home, Shield, Users, Package, Download, UserCheck, Activity, Settings, Smartphone, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
 import { Card } from "./ui/card";
-import TestDialog from "./TestDialog";
+import VerificationDialog from "./VerificationDialog";
 
 const GooglePlayConsole = () => {
   const [verificationDialogOpen, setVerificationDialogOpen] = useState(false);
@@ -118,7 +118,7 @@ const GooglePlayConsole = () => {
         </main>
       </div>
       
-      <TestDialog 
+      <VerificationDialog 
         open={verificationDialogOpen}
         onOpenChange={(open) => {
           console.log("Dialog onOpenChange called with:", open);
