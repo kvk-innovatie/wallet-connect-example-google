@@ -604,16 +604,16 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent ref={dialogContentRef} className="max-w-lg max-h-[80vh] overflow-y-auto">
         <DialogHeader className="flex flex-row items-center gap-4 space-y-0 pb-4">
-          <DialogTitle className="text-xl font-normal">Verify your identity</DialogTitle>
+          <DialogTitle className="text-xl font-normal">Verify your organisation</DialogTitle>
           <DialogDescription>
-            Complete the identity verification process to enable payments
+            Complete the verification process to enable payments
           </DialogDescription>
         </DialogHeader>
 
         <div className="space-y-8">
           {/* Wallet Connection Section */}
           <div className="space-y-4">
-            <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
+            {/* <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
               <div className="flex flex-col items-center text-center gap-4">
                 <WalletErrorBoundary>
                   <div className="inline-block">
@@ -641,7 +641,7 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
                   </div>
                 )}
               </div>
-            </div>
+            </div>  */}
 
             <div className="bg-purple-50 border border-purple-200 rounded-lg p-4">
               <div className="flex flex-col items-center text-center gap-4">
@@ -651,7 +651,7 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
                       clientId="nlw_6c168b1faee461183898df51f99c5478"
                       apiKey="a20f48c8f003502fc1f8db5751255178683041744670d6a6b059c0a6881745fa"
                       business
-                      label="Share data with your business wallet"
+                      label="Share data with your Business Wallet"
                       lang="en"
                       onSuccess={(attrs) => {
                         console.log("Business wallet connection successful:", attrs);
@@ -685,7 +685,7 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
             </div>
           </div>
 
-          {/* Personal Identity Section */}
+{/* 
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-6 h-6 bg-google-blue text-white rounded-full flex items-center justify-center text-sm font-medium min-w-[24px] min-h-[24px]">
@@ -865,7 +865,7 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
             </div>
           </div>
 
-          {/* Address Section */}
+          // Address Section 
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-6 h-6 bg-google-blue text-white rounded-full flex items-center justify-center text-sm font-medium min-w-[24px] min-h-[24px]">
@@ -1018,13 +1018,14 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
                 </div>
               </Form>
             </div>
-          </div>
+          </div> 
+          */}
 
           {/* Organization Section */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-6 h-6 bg-google-blue text-white rounded-full flex items-center justify-center text-sm font-medium min-w-[24px] min-h-[24px]">
-                3
+                1
               </div>
               <h3 className="font-medium text-gray-900">Organisation information</h3>
             </div>
@@ -1339,7 +1340,7 @@ const VerificationDialog: React.FC<VerificationDialogProps> = ({ open, onOpenCha
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-6 h-6 bg-google-blue text-white rounded-full flex items-center justify-center text-sm font-medium min-w-[24px] min-h-[24px]">
-                4
+                2
               </div>
               <h3 className="font-medium text-gray-900">Ultimate beneficial owners</h3>
             </div>

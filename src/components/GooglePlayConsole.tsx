@@ -102,7 +102,7 @@ const GooglePlayConsole = () => {
                       </span>
                     </div>
                     <p className="text-gray-700">
-                      Only verified identity and organisation data was shared, so no further review is needed and payments are now enabled.
+                      Only verified organisational data was shared, so no further review is needed and payments are now enabled.
                     </p>
                   </div>
                 </div>
@@ -123,7 +123,7 @@ const GooglePlayConsole = () => {
                     You have reached the threshold of earnings to get paid
                   </h2>
                   <p className="text-gray-600">
-                    Your earnings have reached the €3,000 threshold for payment. To receive your payments, you need to verify your identity and organization documents to comply with our payment policies and regulatory requirements.
+                    Your earnings have reached the €3,000 threshold for payment. To receive your payments, you need to verify your organization's documents to comply with our payment policies and regulatory requirements.
                   </p>
                 </div>
 
@@ -131,10 +131,10 @@ const GooglePlayConsole = () => {
                   <ArrowRight className="w-5 h-5 text-google-blue mt-1 flex-shrink-0" />
                   <div className="flex-1">
                     <h3 className="text-base font-medium text-google-blue mb-2">
-                      Verify your identity and organisation
+                      Verify your organisation
                     </h3>
                     <p className="text-sm text-gray-600 mb-4">
-                      Upload official documents to verify your identity and organization details. This process ensures secure payments and compliance with financial regulations. The verification process may take a few days.
+                      Upload official documents to verify your organisation's details. This process ensures secure payments and compliance with financial regulations. The verification process may take a few days.
                     </p>
                     <Button 
                       className="bg-google-blue hover:bg-google-blue-hover text-white"
