@@ -55,11 +55,11 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
 
     /* Google Play Console colors */
-    --google-blue: 214 100% 50%;
-    --google-blue-hover: 214 100% 45%;
+    --google-blue: 4 71% 50%;
+    --google-blue-hover: 4 71% 40%;
     --google-sidebar: 210 25% 97%;
-    --google-sidebar-selected: 214 100% 95%;
-    --google-border-accent: 214 100% 50%;
+    --google-sidebar-selected: 7 86% 86%;
+    --google-border-accent: 4 71% 50%;
   }
 
   .dark {
@@ -100,11 +100,11 @@ All colors MUST be HSL.
     --sidebar-ring: 217.2 91.2% 59.8%;
 
     /* Google Play Console colors - dark mode */
-    --google-blue: 214 100% 60%;
-    --google-blue-hover: 214 100% 55%;
+    --google-blue: 4 71% 60%;
+    --google-blue-hover: 4 71% 50%;
     --google-sidebar: 240 5.9% 10%;
-    --google-sidebar-selected: 214 50% 20%;
-    --google-border-accent: 214 100% 60%;
+    --google-sidebar-selected: 7 86% 86%;
+    --google-border-accent: 4 71% 60%;
   }
 }
 

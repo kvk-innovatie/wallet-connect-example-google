@@ -59,7 +59,7 @@
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
     "vaul": "^0.9.9",
-    "wallet-connect-button-react": "^1.1.6",
+    "wallet-connect-button-react": "^1.1.10",
     "zod": "^4.1.8"
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-/* Wallet Connect Button Styling using ::part() selectors */
+/* Personal Wallet Button Styling (Blue) */
 nl-wallet-button::part(button) {
   background: #1a73e8 !important;
   background-color: #1a73e8 !important;
@@ -24,4 +24,15 @@ nl-wallet-button::part(button-span) {
   color: white !important;
   font-weight: 500 !important;
   font-family: inherit !important;
+}
+
+/* Business Wallet Button Styling (Dark Purple) - Target by parent container */
+.bg-purple-50 nl-wallet-button::part(button) {
+  background: #aa418c !important;
+  background-color: #aa418c !important;
+}
+
+.bg-purple-50 nl-wallet-button::part(button):hover {
+  background: #86326e !important;
+  background-color: #86326e !important;
 }
